@@ -1,0 +1,30 @@
+[
+  {
+    "id": "gun-live-1",
+    "category": "UNESCO & Kültür",
+    "title": "Gordion Antik Kenti ve Anadolu Ahşap Hipostil Camileri",
+    "summary": "Ankara Polatlı'daki Gordion Antik Kenti ve Anadolu'nun orta çağ ahşap direkli camileri Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki güncel kültür varlıklarıdır.",
+    "tag": "UNESCO"
+  },
+  {
+    "id": "gun-live-2",
+    "category": "Bilim & Uzay",
+    "title": "TÜRKSAT 6A Yerli Haberleşme Uydusu & İnsanlı Uzay Misyonu",
+    "summary": "Türkiye'nin ilk yerli ve millî haberleşme uydusu TÜRKSAT 6A ile ilk insanlı uzay bilim misyonu KPSS Güncel Bilgiler için öne çıkan başlıklardır.",
+    "tag": "Teknoloji"
+  },
+  {
+    "id": "gun-live-3",
+    "category": "Uluslararası Kuruluşlar",
+    "title": "Türk Devletleri Teşkilatı Üyeleri ve Gözlemcileri",
+    "summary": "Üyeler: Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan. Gözlemciler: Macaristan, Türkmenistan, KKTC.",
+    "tag": "Diplomasi"
+  },
+  {
+    "id": "gun-live-4",
+    "category": "Anayasa & Mevzuat",
+    "title": "1982 Anayasası TBMM Kritik Çoğunlukları",
+    "summary": "Toplantı yeter sayısı 200, asgari karar yeter sayısı 151, genel/özel af 360 (3/5), referandumsuz anayasa değişikliği 400 (2/3).",
+    "tag": "Mevzuat"
+  }
+]

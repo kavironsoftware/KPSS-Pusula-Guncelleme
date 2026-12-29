@@ -1,0 +1,149 @@
+[
+  {
+    "id": "q-tr-1",
+    "subjectId": "turkce",
+    "topic": "Yazım Kuralları",
+    "stem": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yapılmıştır?",
+    "choices": [
+      "Bu konuyu art arda üç kez gözden geçirdik.",
+      "Toplantıda pek çok önemli karar alındı.",
+      "Sınav sonuçları açıklanınca herkez çok sevindi.",
+      "Yeni görevine başlamak için başvuru formunu doldurdu.",
+      "Bilimsel araştırmalarda iş birliği büyük önem taşır."
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Herkez\" sözcüğünün TDK'ye göre doğru yazımı \"herkes\"tir."
+  },
+  {
+    "id": "q-mat-1",
+    "subjectId": "matematik",
+    "topic": "Temel Kavramlar",
+    "stem": "Ardışık 5 tek tam sayının toplamı 135 olduğuna göre en büyük sayı kaçtır?",
+    "choices": ["27", "29", "31", "33", "35"],
+    "correctIndex": 2,
+    "explanation": "Ortanca sayı = 135 / 5 = 27. Ardışık tek sayılar 23, 25, 27, 29, 31 olur. En büyük sayı 31'dir."
+  },
+  {
+    "id": "q-tar-1",
+    "subjectId": "tarih",
+    "topic": "Osmanlı Kültür ve Medeniyeti",
+    "stem": "Osmanlı Devleti'nde Divan-ı Hümayun'da fethedilen toprakların kaydını tutan ve padişahın fermanlarına tuğra çeken görevli aşağıdakilerden hangisidir?",
+    "choices": ["Kazasker", "Defterdar", "Nişancı", "Reisülküttab", "Şeyhülislam"],
+    "correctIndex": 2,
+    "explanation": "Nişancı kalemiye sınıfındandır; tapu-tahrir defterlerini tutar ve fermanlara padişahın tuğrasını çeker."
+  },
+  {
+    "id": "q-cog-1",
+    "subjectId": "cografya",
+    "topic": "Yer Şekilleri",
+    "stem": "Aşağıdaki dağlardan hangisi kırılma (horst-graben) sonucu oluşmamıştır?",
+    "choices": ["Kaz Dağları", "Bozdağlar", "Aydın Dağları", "Nur (Amanos) Dağları", "Kaçkar Dağları"],
+    "correctIndex": 4,
+    "explanation": "Kaçkar Dağları Doğu Karadeniz'de yer alan bir kıvrım dağıdır; diğer dördü kırık (horst) dağlarıdır."
+  },
+  {
+    "id": "q-vat-1",
+    "subjectId": "vatandaslik",
+    "topic": "1982 Anayasası Yasama",
+    "stem": "1982 Anayasası'na göre TBMM'nin toplantı yeter sayısı aşağıdakilerden hangisidir?",
+    "choices": ["151", "184", "200", "301", "360"],
+    "correctIndex": 2,
+    "explanation": "TBMM üye tam sayısının (600) üçte biri olan 200 milletvekili ile toplanır; karar yeter sayısı ise en az 151'dir."
+  },
+  {
+    "id": "q-gun-1",
+    "subjectId": "guncel",
+    "topic": "Uluslararası Örgütler",
+    "stem": "Aşağıdakilerden hangisi Birleşmiş Milletler Güvenlik Konseyi'nin 5 daimî üyesinden biri değildir?",
+    "choices": ["Fransa", "Çin", "Rusya", "Almanya", "İngiltere"],
+    "correctIndex": 3,
+    "explanation": "5 daimî üye FİRÇA şifresiyle hatırlanır: Fransa, İngiltere, Rusya, Çin, ABD. Almanya daimî üye değildir."
+  },
+  {
+    "id": "q-huk-1",
+    "subjectId": "hukuk",
+    "topic": "İdare Hukuku ve İYUK",
+    "stem": "2577 Sayılı İYUK'a göre özel kanunlarda ayrı süre gösterilmeyen hallerde idare mahkemelerinde ve vergi mahkemelerinde dava açma süreleri sırasıyla kaç gündür?",
+    "choices": ["30 gün - 15 gün", "60 gün - 30 gün", "60 gün - 60 gün", "45 gün - 30 gün", "90 gün - 60 gün"],
+    "correctIndex": 1,
+    "explanation": "İYUK m.7 uyarınca Danıştay ve idare mahkemelerinde genel dava açma süresi 60 gün, vergi mahkemelerinde 30 gündür."
+  },
+  {
+    "id": "q-ikt-1",
+    "subjectId": "iktisat",
+    "topic": "Makro İktisat — IS-LM",
+    "stem": "Keynesyen iktisatta ekonominin likidite tuzağı içinde bulunduğu bir durumda IS-LM analizine göre aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "LM eğrisi dikeydir ve para politikası tam etkindir.",
+      "LM eğrisi yataydır; para politikası etkisiz, maliye politikası tam etkindir.",
+      "IS eğrisi yataydır ve dışlama etkisi %100'dür.",
+      "Genişletici maliye politikası faiz oranlarını hızla yükseltir.",
+      "Para arzı artışı reel geliri çarpan kadar büyütür."
+    ],
+    "correctIndex": 1,
+    "explanation": "Likidite tuzağında LM yataydır; para politikası etkisiz, maliye politikası tam etkindir (dışlama etkisi sıfır)."
+  },
+  {
+    "id": "q-mal-1",
+    "subjectId": "maliye",
+    "topic": "Vergi Hukuku (VUK)",
+    "stem": "Vergi Usul Kanunu'na göre vergi alacağının matrah ve nispetler üzerinden hesaplanarak miktar itibarıyla tespit edildiği idari işlem hangisidir?",
+    "choices": ["Tebliğ", "Tahakkuk", "Tarh", "Tahsil", "Terkin"],
+    "correctIndex": 2,
+    "explanation": "VUK m.20 uyarınca verginin hesaplanması aşaması TARH, bildirilmesi TEBLİĞ, kesinleşmesi TAHAKKUK, ödenmesi TAHSİLdir."
+  },
+  {
+    "id": "q-muh-1",
+    "subjectId": "muhasebe",
+    "topic": "Tekdüzen Hesap Planı",
+    "stem": "Tekdüzen Hesap Planı'nda Dönen Varlıklar grubunda yer almasına rağmen ALACAK kalanı veren aktif düzenleyici hesap hangisidir?",
+    "choices": ["100 Kasa", "101 Alınan Çekler", "103 Verilen Çekler ve Ödeme Emirleri (-)", "120 Alıcılar", "153 Ticari Mallar"],
+    "correctIndex": 2,
+    "explanation": "103 Verilen Çekler ve Ödeme Emirleri (-) aktif düzenleyici bir hesaptır; ilk kaydı ve artışı ALACAK tarafına yazılır."
+  },
+  {
+    "id": "q-isl-1",
+    "subjectId": "isletme",
+    "topic": "Yönetim ve Organizasyon",
+    "stem": "Yönetim fonksiyonlarını Planlama, Örgütleme, Yöneltme, Koordinasyon ve Denetim şeklinde sistemleştiren klasik kuramcı kimdir?",
+    "choices": ["Frederick Taylor", "Henri Fayol", "Elton Mayo", "Abraham Maslow", "Douglas McGregor"],
+    "correctIndex": 1,
+    "explanation": "Yönetim Süreci Yaklaşımının kurucusu Henri Fayol 5 yönetim fonksiyonunu ve 14 yönetim ilkesini tanımlamıştır."
+  },
+  {
+    "id": "q-ky-1",
+    "subjectId": "kamu_yonetimi",
+    "topic": "Yönetim Bilimi",
+    "stem": "İş bölümü, hiyerarşi, yazılı kurallar, gayrişahsilik ve liyakat ilkelerine dayalı İdeal Tip Bürokrasi modelinin kurucusu kimdir?",
+    "choices": ["Karl Marx", "Max Weber", "Woodrow Wilson", "Herbert Simon", "Dwight Waldo"],
+    "correctIndex": 1,
+    "explanation": "Max Weber yasal-ussal otoriteye dayalı ideal tip bürokrasi modelini geliştirmiştir."
+  },
+  {
+    "id": "q-ui-1",
+    "subjectId": "uluslararasi_iliskiler",
+    "topic": "Siyasi Tarih",
+    "stem": "Modern egemen ulus-devletler sisteminin başlangıcı kabul edilen 1648 tarihli antlaşma hangisidir?",
+    "choices": ["Viyana Kongresi", "Utrecht Barışı", "Westphalia Barışı", "Versay Antlaşması", "San Francisco Şartı"],
+    "correctIndex": 2,
+    "explanation": "1648 Westphalia Barışı modern egemen ulus-devlet sisteminin temel taşıdır."
+  },
+  {
+    "id": "q-ceko-1",
+    "subjectId": "ceko",
+    "topic": "Bireysel İş Hukuku (4857)",
+    "stem": "4857 Sayılı İş Kanunu'na göre iş sözleşmesinde deneme süresi kural olarak en çok kaç ay olabilir?",
+    "choices": ["1 ay", "2 ay", "3 ay", "4 ay", "6 ay"],
+    "correctIndex": 1,
+    "explanation": "4857 sayılı İş Kanunu m.15 uyarınca deneme süresi en çok 2 aydır (TİS ile 4 aya kadar uzatılabilir)."
+  },
+  {
+    "id": "q-ist-1",
+    "subjectId": "istatistik",
+    "topic": "Hipotez Testleri",
+    "stem": "Gerçekte DOĞRU olan sıfır hipotezinin (H0) reddedilmesiyle yapılan hata türü hangisidir?",
+    "choices": ["I. Tip Hata (α)", "II. Tip Hata (β)", "Örnekleme Yanlılığı", "Çoklu Doğrusallık", "Değişen Varyans"],
+    "correctIndex": 0,
+    "explanation": "Doğru H0'ı reddetmek I. Tip Hata (α); yanlış H0'ı kabul etmek II. Tip Hata (β)'dır."
+  }
+]

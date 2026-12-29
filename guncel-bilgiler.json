@@ -3,21 +3,21 @@
     "id": "gun-live-1",
     "category": "UNESCO & Kültür",
     "title": "Gordion Antik Kenti ve Anadolu Ahşap Hipostil Camileri",
-    "summary": "Ankara Polatlı'daki Gordion Antik Kenti ve Anadolu'nun orta çağ ahşap direkli camileri Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki güncel kültür varlıklarıdır.",
+    "summary": "Ankara Polatlı'daki Gordion Antik Kenti ve Anadolu'nun orta çağ ahşap direkli camileri (Eşrefoğlu, Mahmut Bey, Sivrihisar Ulu, Ahi Şerefeddin, Afyon Ulu) Türkiye'nin UNESCO Dünya Mirası Listesi'ndeki güncel kültür varlıklarıdır.",
     "tag": "UNESCO"
   },
   {
     "id": "gun-live-2",
     "category": "Bilim & Uzay",
     "title": "TÜRKSAT 6A Yerli Haberleşme Uydusu & İnsanlı Uzay Misyonu",
-    "summary": "Türkiye'nin ilk yerli ve millî haberleşme uydusu TÜRKSAT 6A ile ilk insanlı uzay bilim misyonu KPSS Güncel Bilgiler için öne çıkan başlıklardır.",
+    "summary": "Türkiye'nin ilk yerli ve millî haberleşme uydusu TÜRKSAT 6A ile ilk Türk astronot Alper Gezeravcı (ISS'te 13 deney) ve Tuva Cihangir Atasever KPSS Güncel Bilgiler için öne çıkan başlıklardır.",
     "tag": "Teknoloji"
   },
   {
     "id": "gun-live-3",
     "category": "Uluslararası Kuruluşlar",
     "title": "Türk Devletleri Teşkilatı Üyeleri ve Gözlemcileri",
-    "summary": "Üyeler: Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan. Gözlemciler: Macaristan, Türkmenistan, KKTC.",
+    "summary": "Üyeler: Türkiye, Azerbaycan, Kazakistan, Kırgızistan, Özbekistan. Gözlemciler: Macaristan, Türkmenistan, KKTC. Merkezi İstanbul'dadır.",
     "tag": "Diplomasi"
   },
   {
@@ -26,5 +26,117 @@
     "title": "1982 Anayasası TBMM Kritik Çoğunlukları",
     "summary": "Toplantı yeter sayısı 200, asgari karar yeter sayısı 151, genel/özel af 360 (3/5), referandumsuz anayasa değişikliği 400 (2/3).",
     "tag": "Mevzuat"
+  },
+  {
+    "id": "gun-live-5",
+    "category": "Bilim & Ekonomi",
+    "title": "Nobel Ödüllü Türk Bilim İnsanları ve Yazarlar",
+    "summary": "Orhan Pamuk (2006 Edebiyat), Aziz Sancar (2015 Kimya — DNA onarımı), Daron Acemoğlu (2024 Ekonomi — kurumların refaha etkisi).",
+    "tag": "Nobel"
+  },
+  {
+    "id": "gun-live-6",
+    "category": "Spor & Olimpiyat",
+    "title": "Olimpiyat Ev Sahipleri (2024 – 2032)",
+    "summary": "Yaz Olimpiyatları: 2024 Paris, 2028 Los Angeles (ABD), 2032 Brisbane (Avustralya). Kış Olimpiyatları: 2026 Milano-Cortina (İtalya).",
+    "tag": "Spor"
+  },
+  {
+    "id": "gun-live-7",
+    "category": "UNESCO & Kültür",
+    "title": "Göbeklitepe ve Taş Tepeler Projesi (Şanlıurfa)",
+    "summary": "İnsanlık tarihinin bilinen en eski anıtsal inanç merkezi Göbeklitepe (2018 UNESCO) ile Karahantepe'yi kapsayan Taş Tepeler Neolitik Çağ kazıları dünya arkeolojisinde çığır açmıştır.",
+    "tag": "Arkeoloji"
+  },
+  {
+    "id": "gun-live-8",
+    "category": "Coğrafya & Enerji",
+    "title": "Türkiye'nin İlk Nükleer Güç Santrali: Akkuyu (Mersin)",
+    "summary": "Mersin Gülnar'da inşa edilen Akkuyu NGS Türkiye'nin ilk nükleer santralidir. Ayrıca Karadeniz Sakarya Gaz Sahası (Filyos) doğal gaz üretimi stratejik enerji başlığıdır.",
+    "tag": "Enerji"
+  },
+  {
+    "id": "gun-live-9",
+    "category": "Ulaşım & Altyapı",
+    "title": "1915 Çanakkale Köprüsü & Zigana Tüneli",
+    "summary": "1915 Çanakkale Köprüsü 2023 m orta açıklığıyla dünyanın en uzun orta açıklıklı asma köprüsüdür. Yeni Zigana Tüneli (14,5 km) Avrupa'nın en uzun çift tüplü kara yolu tünelidir.",
+    "tag": "Altyapı"
+  },
+  {
+    "id": "gun-live-10",
+    "category": "Kültür & Sanat",
+    "title": "Cittaslow (Sakin Şehirler) — Türkiye'nin İlk Sakin Şehri",
+    "summary": "Türkiye'nin ilk sakin şehri İzmir Seferihisar'dır (2009). Ardından Akyaka, Halfeti, Şavşat, Taraklı, Eğirdir, Finike, Ahlat, Kemaliye gibi 20'den fazla ilçe listeye girmiştir.",
+    "tag": "Kültür"
+  },
+  {
+    "id": "gun-live-11",
+    "category": "Uluslararası Kuruluşlar",
+    "title": "BM Güvenlik Konseyi 5 Daimi Üyesi (FİRÇA)",
+    "summary": "Fransa, İngiltere, Rusya, Çin, ABD. Veto yetkisine sahip 5 daimi üye + 2 yıllığına seçilen 10 geçici üyeden oluşur.",
+    "tag": "BM"
+  },
+  {
+    "id": "gun-live-12",
+    "category": "Uluslararası Kuruluşlar",
+    "title": "NATO'nun En Yeni Üyeleri",
+    "summary": "Finlandiya (2023 — 31. üye) ve İsveç (2024 — 32. üye) NATO'ya katılan en son ülkelerdir. Türkiye 1952'de katılmıştır.",
+    "tag": "NATO"
+  },
+  {
+    "id": "gun-live-13",
+    "category": "Edebiyat & Sanat",
+    "title": "İstiklâl Marşı ve Mehmet Akif Ersoy",
+    "summary": "12 Mart 1921'de TBMM'de kabul edildi. İlk bestesi Ali Rıfat Çağatay, bugünkü bestesi Osman Zeki Üngör'e aittir. Safahat'a alınmamıştır.",
+    "tag": "Edebiyat"
+  },
+  {
+    "id": "gun-live-14",
+    "category": "Savunma & Teknoloji",
+    "title": "Millî Muharip Uçak KAAN & TCG Anadolu",
+    "summary": "KAAN (5. nesil millî savaş uçağı) ilk uçuşunu Şubat 2024'te gerçekleştirdi. TCG Anadolu dünyanın ilk SİHA gemisi olarak envantere girdi.",
+    "tag": "Teknoloji"
+  },
+  {
+    "id": "gun-live-15",
+    "category": "UNESCO & Kültür",
+    "title": "UNESCO Yaratıcı Şehirler Ağı (Gastronomi)",
+    "summary": "Türkiye'den gastronomi alanında Gaziantep, Hatay ve Afyonkarahisar UNESCO Yaratıcı Şehirler Ağı'ndadır. Kütahya (zanaat), İstanbul (tasarım), Kırşehir (müzik), Bursa (zanaat).",
+    "tag": "UNESCO"
+  },
+  {
+    "id": "gun-live-16",
+    "category": "Coğrafya & Doğa",
+    "title": "Türkiye'nin İlk Millî Parkı ve İlk Jeoparkı",
+    "summary": "İlk Millî Park: Yozgat Çamlığı (1958). UNESCO Küresel Jeoparkı: Kula-Salihli Volkanik Jeoparkı (Manisa).",
+    "tag": "Doğa"
+  },
+  {
+    "id": "gun-live-17",
+    "category": "Anayasa & Hukuk",
+    "title": "Yüksek Mahkemeler (4 Adet)",
+    "summary": "1982 Anayasası'na göre Yüksek Mahkemeler: Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi. (Sayıştay ve YSK yüksek mahkeme değildir!)",
+    "tag": "Hukuk"
+  },
+  {
+    "id": "gun-live-18",
+    "category": "Tarih & Kültür",
+    "title": "Divânu Lugâti't-Türk ve Kutadgu Bilig",
+    "summary": "İlk Türkçe sözlük Divânu Lugâti't-Türk (Kaşgarlı Mahmut, 1072-1074) ve ilk siyasetname Kutadgu Bilig (Yusuf Has Hacip, 1069) Karahanlılar dönemi eserleridir.",
+    "tag": "Tarih"
+  },
+  {
+    "id": "gun-live-19",
+    "category": "Bilim & Sağlık",
+    "title": "TÜBİTAK ve Antarktika Bilim Seferleri",
+    "summary": "Türkiye, Horseshoe Adası'ndaki geçici bilim kampıyla her yıl Ulusal Antarktika Bilim Seferi düzenleyerek iklim ve kutup araştırmaları yürütmektedir.",
+    "tag": "Bilim"
+  },
+  {
+    "id": "gun-live-20",
+    "category": "Spor",
+    "title": "Paris 2024 Türk Sporcuları Öne Çıkanlar",
+    "summary": "Yusuf Dikeç & Şevval İlayda Tarhan (10m havalı tabanca karma gümüş), Buse Naz Çakıroğlu (boks gümüş), Hatice Akbaş (boks gümüş), Mete Gazoz / okçuluk takımı bronz.",
+    "tag": "Spor"
   }
 ]

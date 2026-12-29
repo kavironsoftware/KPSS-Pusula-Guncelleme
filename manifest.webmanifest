@@ -1,0 +1,19 @@
+{
+  "name": "KPSS Pusula — Kişisel KPSS Koçluk Stüdyosu",
+  "short_name": "KPSS Pusula",
+  "description": "KPSS GY-GK & A Grubu %100 Çevrimdışı Konu Anlatım, Soru Bankası ve Dijital Koçluk Stüdyosu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0F14",
+  "theme_color": "#0A0F14",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

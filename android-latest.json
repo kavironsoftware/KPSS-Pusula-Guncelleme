@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "versionCode": 3,
+  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.2.0/KPSS-Pusula-1.2.0.apk",
+  "sha256": "9895b8e0033c8fda43bf7bc9fb974a6efe806454c41ad4f8479300b36fa6a4f5",
+  "notes": "KPSS Pusula v1.2.0 — 30 Yeni Ücretsiz Koçluk Özelliği + Tam Güvenlik & KVKK Sertleştirmesi (Optik Form, Türkiye Harita Oyunu, SM-2 Altın Kartlar, Web Audio Odak Sesleri, AES-256 Şifreli Yedek, PIN Kilidi, CSP/RLS/Android Kalkanı)",
+  "publishedAt": "2026-12-29T07:23:35.895Z"
+}

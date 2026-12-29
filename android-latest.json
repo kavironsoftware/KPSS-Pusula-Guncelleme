@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "versionCode": 5,
-  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.4.0/KPSS-Pusula-1.4.0.apk",
-  "sha256": "3559095cafea0729fab6290cf67e12b3a3ace614e86fa1ba9bc9b46496109a0e",
-  "notes": "KPSS Pusula v1.4.0 — Tam kapsamlı KPSS A Grubu (9 alan dersi, 54 konu, 40 soruluk A Grubu optik ve KPSSP48/P4/P14/P19/P29 puan motoru) + Adım adım Rehberli Video Koçluk Stüdyosu (İzle, kritik noktaları not al, konu sonu testini çöz).",
-  "publishedAt": "2026-12-29T11:24:06.089Z"
+  "version": "1.5.0",
+  "versionCode": 6,
+  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.5.0/KPSS-Pusula-1.5.0.apk",
+  "sha256": "3edc3ef43648dbb76e3b4550f9d0bd30ec4c8cd4b24c1df62acccdc9b9456769",
+  "notes": "KPSS Pusula v1.5.0 — %100 Çevrimdışı 132 Konu Anlatım Föyü (78 GY-GK + 54 KPSS A Grubu), Özet Tablolar, Çözümlü Örnekler ve 321 Özgün 5 Şıklı Soru Bankası.",
+  "publishedAt": "2026-12-29T12:28:47.501Z"
 }

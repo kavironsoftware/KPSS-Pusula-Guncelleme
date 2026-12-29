@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.2.0/KPSS-Pusula-1.2.0.apk",
-  "sha256": "9895b8e0033c8fda43bf7bc9fb974a6efe806454c41ad4f8479300b36fa6a4f5",
-  "notes": "KPSS Pusula v1.2.0 — 30 Yeni Ücretsiz Koçluk Özelliği + Tam Güvenlik & KVKK Sertleştirmesi (Optik Form, Türkiye Harita Oyunu, SM-2 Altın Kartlar, Web Audio Odak Sesleri, AES-256 Şifreli Yedek, PIN Kilidi, CSP/RLS/Android Kalkanı)",
-  "publishedAt": "2026-12-29T07:23:35.895Z"
+  "version": "1.3.0",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.3.0/KPSS-Pusula-1.3.0.apk",
+  "sha256": "05e7a2871538f1905f5aa699b811ffbd996da310c091aae52747cc43506bc480",
+  "notes": "KPSS Pusula v1.3.0 — Android Ana Ekran Widget, Windows Sistem Tepsisi, Gerçek Akustik (CC0) Sınav Salonu & Odak Sesleri, Çevrimdışı Türkçe OCR, Ebbinghaus Unutma Eğrisi, Branş Mini Testler, KPSS Şifre Kitapçığı, MEB-AGS & A Grubu Paketleri, Hedef Kurumlar, Excel/Anki/Deste Paylaşımı ve Sınav Günü Merkezi",
+  "publishedAt": "2026-12-29T08:07:42.882Z"
 }

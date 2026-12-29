@@ -58,5 +58,92 @@
     "choices": ["Fransa", "Çin", "Rusya", "Almanya", "İngiltere"],
     "correctIndex": 3,
     "explanation": "5 daimî üye FİRÇA şifresiyle hatırlanır: Fransa, İngiltere, Rusya, Çin, ABD. Almanya daimî üye değildir."
+  },
+  {
+    "id": "q-huk-1",
+    "subjectId": "hukuk",
+    "topic": "İdare Hukuku ve İYUK",
+    "stem": "2577 Sayılı İYUK'a göre özel kanunlarda ayrı süre gösterilmeyen hallerde idare mahkemelerinde ve vergi mahkemelerinde dava açma süreleri sırasıyla kaç gündür?",
+    "choices": ["30 gün - 15 gün", "60 gün - 30 gün", "60 gün - 60 gün", "45 gün - 30 gün", "90 gün - 60 gün"],
+    "correctIndex": 1,
+    "explanation": "İYUK m.7 uyarınca Danıştay ve idare mahkemelerinde genel dava açma süresi 60 gün, vergi mahkemelerinde 30 gündür."
+  },
+  {
+    "id": "q-ikt-1",
+    "subjectId": "iktisat",
+    "topic": "Makro İktisat — IS-LM",
+    "stem": "Keynesyen iktisatta ekonominin likidite tuzağı içinde bulunduğu bir durumda IS-LM analizine göre aşağıdakilerden hangisi doğrudur?",
+    "choices": [
+      "LM eğrisi dikeydir ve para politikası tam etkindir.",
+      "LM eğrisi yataydır; para politikası etkisiz, maliye politikası tam etkindir.",
+      "IS eğrisi yataydır ve dışlama etkisi %100'dür.",
+      "Genişletici maliye politikası faiz oranlarını hızla yükseltir.",
+      "Para arzı artışı reel geliri çarpan kadar büyütür."
+    ],
+    "correctIndex": 1,
+    "explanation": "Likidite tuzağında LM yataydır; para politikası etkisiz, maliye politikası tam etkindir (dışlama etkisi sıfır)."
+  },
+  {
+    "id": "q-mal-1",
+    "subjectId": "maliye",
+    "topic": "Vergi Hukuku (VUK)",
+    "stem": "Vergi Usul Kanunu'na göre vergi alacağının matrah ve nispetler üzerinden hesaplanarak miktar itibarıyla tespit edildiği idari işlem hangisidir?",
+    "choices": ["Tebliğ", "Tahakkuk", "Tarh", "Tahsil", "Terkin"],
+    "correctIndex": 2,
+    "explanation": "VUK m.20 uyarınca verginin hesaplanması aşaması TARH, bildirilmesi TEBLİĞ, kesinleşmesi TAHAKKUK, ödenmesi TAHSİLdir."
+  },
+  {
+    "id": "q-muh-1",
+    "subjectId": "muhasebe",
+    "topic": "Tekdüzen Hesap Planı",
+    "stem": "Tekdüzen Hesap Planı'nda Dönen Varlıklar grubunda yer almasına rağmen ALACAK kalanı veren aktif düzenleyici hesap hangisidir?",
+    "choices": ["100 Kasa", "101 Alınan Çekler", "103 Verilen Çekler ve Ödeme Emirleri (-)", "120 Alıcılar", "153 Ticari Mallar"],
+    "correctIndex": 2,
+    "explanation": "103 Verilen Çekler ve Ödeme Emirleri (-) aktif düzenleyici bir hesaptır; ilk kaydı ve artışı ALACAK tarafına yazılır."
+  },
+  {
+    "id": "q-isl-1",
+    "subjectId": "isletme",
+    "topic": "Yönetim ve Organizasyon",
+    "stem": "Yönetim fonksiyonlarını Planlama, Örgütleme, Yöneltme, Koordinasyon ve Denetim şeklinde sistemleştiren klasik kuramcı kimdir?",
+    "choices": ["Frederick Taylor", "Henri Fayol", "Elton Mayo", "Abraham Maslow", "Douglas McGregor"],
+    "correctIndex": 1,
+    "explanation": "Yönetim Süreci Yaklaşımının kurucusu Henri Fayol 5 yönetim fonksiyonunu ve 14 yönetim ilkesini tanımlamıştır."
+  },
+  {
+    "id": "q-ky-1",
+    "subjectId": "kamu_yonetimi",
+    "topic": "Yönetim Bilimi",
+    "stem": "İş bölümü, hiyerarşi, yazılı kurallar, gayrişahsilik ve liyakat ilkelerine dayalı İdeal Tip Bürokrasi modelinin kurucusu kimdir?",
+    "choices": ["Karl Marx", "Max Weber", "Woodrow Wilson", "Herbert Simon", "Dwight Waldo"],
+    "correctIndex": 1,
+    "explanation": "Max Weber yasal-ussal otoriteye dayalı ideal tip bürokrasi modelini geliştirmiştir."
+  },
+  {
+    "id": "q-ui-1",
+    "subjectId": "uluslararasi_iliskiler",
+    "topic": "Siyasi Tarih",
+    "stem": "Modern egemen ulus-devletler sisteminin başlangıcı kabul edilen 1648 tarihli antlaşma hangisidir?",
+    "choices": ["Viyana Kongresi", "Utrecht Barışı", "Westphalia Barışı", "Versay Antlaşması", "San Francisco Şartı"],
+    "correctIndex": 2,
+    "explanation": "1648 Westphalia Barışı modern egemen ulus-devlet sisteminin temel taşıdır."
+  },
+  {
+    "id": "q-ceko-1",
+    "subjectId": "ceko",
+    "topic": "Bireysel İş Hukuku (4857)",
+    "stem": "4857 Sayılı İş Kanunu'na göre iş sözleşmesinde deneme süresi kural olarak en çok kaç ay olabilir?",
+    "choices": ["1 ay", "2 ay", "3 ay", "4 ay", "6 ay"],
+    "correctIndex": 1,
+    "explanation": "4857 sayılı İş Kanunu m.15 uyarınca deneme süresi en çok 2 aydır (TİS ile 4 aya kadar uzatılabilir)."
+  },
+  {
+    "id": "q-ist-1",
+    "subjectId": "istatistik",
+    "topic": "Hipotez Testleri",
+    "stem": "Gerçekte DOĞRU olan sıfır hipotezinin (H0) reddedilmesiyle yapılan hata türü hangisidir?",
+    "choices": ["I. Tip Hata (α)", "II. Tip Hata (β)", "Örnekleme Yanlılığı", "Çoklu Doğrusallık", "Değişen Varyans"],
+    "correctIndex": 0,
+    "explanation": "Doğru H0'ı reddetmek I. Tip Hata (α); yanlış H0'ı kabul etmek II. Tip Hata (β)'dır."
   }
 ]

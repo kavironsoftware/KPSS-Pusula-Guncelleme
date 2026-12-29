@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q-tr-1",
+    "subjectId": "turkce",
+    "topic": "Yazım Kuralları",
+    "stem": "Aşağıdaki cümlelerin hangisinde yazım yanlışı yapılmıştır?",
+    "choices": [
+      "Bu konuyu art arda üç kez gözden geçirdik.",
+      "Toplantıda pek çok önemli karar alındı.",
+      "Sınav sonuçları açıklanınca herkez çok sevindi.",
+      "Yeni görevine başlamak için başvuru formunu doldurdu.",
+      "Bilimsel araştırmalarda iş birliği büyük önem taşır."
+    ],
+    "correctIndex": 2,
+    "explanation": "\"Herkez\" sözcüğünün TDK'ye göre doğru yazımı \"herkes\"tir."
+  },
+  {
+    "id": "q-mat-1",
+    "subjectId": "matematik",
+    "topic": "Temel Kavramlar",
+    "stem": "Ardışık 5 tek tam sayının toplamı 135 olduğuna göre en büyük sayı kaçtır?",
+    "choices": ["27", "29", "31", "33", "35"],
+    "correctIndex": 2,
+    "explanation": "Ortanca sayı = 135 / 5 = 27. Ardışık tek sayılar 23, 25, 27, 29, 31 olur. En büyük sayı 31'dir."
+  },
+  {
+    "id": "q-tar-1",
+    "subjectId": "tarih",
+    "topic": "Osmanlı Kültür ve Medeniyeti",
+    "stem": "Osmanlı Devleti'nde Divan-ı Hümayun'da fethedilen toprakların kaydını tutan ve padişahın fermanlarına tuğra çeken görevli aşağıdakilerden hangisidir?",
+    "choices": ["Kazasker", "Defterdar", "Nişancı", "Reisülküttab", "Şeyhülislam"],
+    "correctIndex": 2,
+    "explanation": "Nişancı kalemiye sınıfındandır; tapu-tahrir defterlerini tutar ve fermanlara padişahın tuğrasını çeker."
+  },
+  {
+    "id": "q-cog-1",
+    "subjectId": "cografya",
+    "topic": "Yer Şekilleri",
+    "stem": "Aşağıdaki dağlardan hangisi kırılma (horst-graben) sonucu oluşmamıştır?",
+    "choices": ["Kaz Dağları", "Bozdağlar", "Aydın Dağları", "Nur (Amanos) Dağları", "Kaçkar Dağları"],
+    "correctIndex": 4,
+    "explanation": "Kaçkar Dağları Doğu Karadeniz'de yer alan bir kıvrım dağıdır; diğer dördü kırık (horst) dağlarıdır."
+  },
+  {
+    "id": "q-vat-1",
+    "subjectId": "vatandaslik",
+    "topic": "1982 Anayasası Yasama",
+    "stem": "1982 Anayasası'na göre TBMM'nin toplantı yeter sayısı aşağıdakilerden hangisidir?",
+    "choices": ["151", "184", "200", "301", "360"],
+    "correctIndex": 2,
+    "explanation": "TBMM üye tam sayısının (600) üçte biri olan 200 milletvekili ile toplanır; karar yeter sayısı ise en az 151'dir."
+  },
+  {
+    "id": "q-gun-1",
+    "subjectId": "guncel",
+    "topic": "Uluslararası Örgütler",
+    "stem": "Aşağıdakilerden hangisi Birleşmiş Milletler Güvenlik Konseyi'nin 5 daimî üyesinden biri değildir?",
+    "choices": ["Fransa", "Çin", "Rusya", "Almanya", "İngiltere"],
+    "correctIndex": 3,
+    "explanation": "5 daimî üye FİRÇA şifresiyle hatırlanır: Fransa, İngiltere, Rusya, Çin, ABD. Almanya daimî üye değildir."
+  }
+]

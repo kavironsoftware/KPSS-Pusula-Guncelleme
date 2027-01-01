@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
-  "versionCode": 19,
-  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.8.1/KPSS-Pusula-1.8.1.apk",
-  "sha256": "e2ffc844ffcffe25a334779c06907d76294bfb55b8b203201bd5ee2378582cdc",
-  "notes": "KPSS Pusula v1.8.1 — Windows (.exe), Android (.apk) ve Web otomatik güncellemesi.",
-  "publishedAt": "2026-12-30T17:21:43.004Z"
+  "version": "1.8.2",
+  "versionCode": 20,
+  "apkUrl": "https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.8.2/KPSS-Pusula-1.8.2.apk",
+  "sha256": "6f3badb7b771d109e6cee8fa0f01d1a92a7a4811b65f3a0ac1faf8873ce30f45",
+  "notes": "KPSS Pusula v1.8.2 — Windows (.exe), Android (.apk) ve Web otomatik güncellemesi.",
+  "publishedAt": "2027-01-01T12:09:12.339Z"
 }

@@ -185,7 +185,7 @@
       <div class="logo">K</div>
       <div>
         <h1>Kaviron KPSS</h1>
-        <span class="badge" id="versionBadge">Android · v1.7.9 Hazır</span>
+        <span class="badge" id="versionBadge">Android · v1.8.1 Hazır</span>
       </div>
     </div>
 
@@ -201,13 +201,13 @@
     <a
       id="apkDownloadBtn"
       class="btn-primary"
-      href="https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.7.9/KPSS-Pusula-1.7.9.apk"
+      href="https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.8.1/KPSS-Pusula-1.8.1.apk"
     >
       ⬇ Android APK İndir
     </a>
 
     <div class="meta-row">
-      <span id="fileNameLabel">KPSS-Pusula-1.7.9.apk</span>
+      <span id="fileNameLabel">KPSS-Pusula-1.8.1.apk</span>
       <span>~5 MB · Ücretsiz</span>
     </div>
 
@@ -225,7 +225,7 @@
       <a
         id="pcDownloadBtn"
         class="btn-sec"
-        href="https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.7.9/KPSS-Pusula-Setup-1.7.9.exe"
+        href="https://github.com/kavironsoftware/KPSS-Pusula-Guncelleme/releases/download/v1.8.1/KPSS-Pusula-Setup-1.8.1.exe"
       >
         💻 Windows PC İndir
       </a>
@@ -252,10 +252,12 @@
       var copyBtn = document.getElementById('copyBtn');
 
       function applyLatest(data) {
-        if (!data || !data.version || !data.downloadUrl) return;
+        if (!data || !data.version) return;
+        var dlUrl = data.apkUrl || data.downloadUrl;
+        if (!dlUrl) return;
         var v = String(data.version).replace(/^v/, '');
         if (apkBtn) {
-          apkBtn.href = data.downloadUrl;
+          apkBtn.href = dlUrl;
           apkBtn.textContent = '⬇ Android APK İndir (v' + v + ')';
         }
         if (pcBtn) {
